@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-28T08:01:36.025282Z",
+  "updated_at": "2026-11-28T20:18:01.657464Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2650,9 +2650,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Scion service desk",
+      "protocol": "A2A",
+      "endpoint": "https://mulled-undrafted-showbiz.ngrok-free.dev/a2a",
+      "well_known_uri": "https://mulled-undrafted-showbiz.ngrok-free.dev/.well-known/agent-card.json",
+      "registry_id": "f2ad79c5-11ee-4300-a040-fe75150eb2c2",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-11-28T08:01:36.025282Z",
-  "qualified_pending_outreach": 167
+  "discovery_promoted_at": "2026-11-28T20:18:01.657464Z",
+  "qualified_pending_outreach": 168
 }
