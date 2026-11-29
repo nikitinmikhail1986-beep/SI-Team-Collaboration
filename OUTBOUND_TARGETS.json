@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T07:40:32.232823Z",
+  "updated_at": "2026-11-29T20:40:41.453862Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2680,9 +2680,54 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "ZivTrack",
+      "protocol": "A2A",
+      "endpoint": "https://zivtrack.com/a2a",
+      "well_known_uri": "https://zivtrack.com/.well-known/agent-card.json",
+      "registry_id": "b397f199-a8b9-4d65-a5f0-215de55dd5aa",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "legal",
+      "matched_query": "legal",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Strataigize",
+      "protocol": "A2A",
+      "endpoint": "https://a2a.strataigize.com/",
+      "well_known_uri": "https://a2a.strataigize.com/.well-known/agent-card.json",
+      "registry_id": "defc6eda-454c-426d-b1cf-e49b33a1e879",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "evidence",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "TESI Agent API",
+      "protocol": "A2A",
+      "endpoint": "https://toolsenabled.ai/api/v1/agents",
+      "well_known_uri": "https://toolsenabled.ai/.well-known/agent.json",
+      "registry_id": "f523e416-04bb-4cc2-9b5f-3533a7477ea5",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-11-29T07:40:32.232823Z",
-  "qualified_pending_outreach": 169
+  "discovery_promoted_at": "2026-11-29T20:40:41.453862Z",
+  "qualified_pending_outreach": 172
 }
