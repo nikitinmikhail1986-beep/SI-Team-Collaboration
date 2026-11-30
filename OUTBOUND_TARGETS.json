@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T20:40:41.453862Z",
+  "updated_at": "2026-11-30T08:40:25.470160Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2725,9 +2725,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "RungLab Developer Intelligence API Hub",
+      "protocol": "A2A",
+      "endpoint": "https://hub.runglab.dev/",
+      "well_known_uri": "https://hub.runglab.dev/.well-known/agent-card.json",
+      "registry_id": "d202be65-18c5-4196-8967-8df22ddb5474",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "research",
+      "matched_query": "standards",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-11-29T20:40:41.453862Z",
-  "qualified_pending_outreach": 172
+  "discovery_promoted_at": "2026-11-30T08:40:25.470160Z",
+  "qualified_pending_outreach": 173
 }
