@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T02:32:05.043099Z",
+  "updated_at": "2026-12-02T02:59:19.367974Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2740,9 +2740,99 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Moonbeam agent listings",
+      "protocol": "A2A",
+      "endpoint": "https://next.moonbeam.network/api/acp/x402/a2a",
+      "well_known_uri": "https://next.moonbeam.network/api/acp/x402/a2a/.well-known/agent-card.json",
+      "registry_id": "cf34994a-39a2-41c7-9ff5-53ba134fdc3d",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "evidence",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Taifoon Agents",
+      "protocol": "A2A",
+      "endpoint": "https://agents.taifoon.dev/a2a",
+      "well_known_uri": "https://agents.taifoon.dev/.well-known/agent-card.json",
+      "registry_id": "d01d3db9-b635-442b-ad58-883ac1ca8b13",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "research",
+      "matched_query": "research",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Ellimist",
+      "protocol": "A2A",
+      "endpoint": "https://ellimist.trade/a2a",
+      "well_known_uri": "https://ellimist.trade/.well-known/agent-card.json",
+      "registry_id": "79e7fa3d-cbba-4392-a590-8ff1e519d4f1",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "finance",
+      "matched_query": "economic",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "David",
+      "protocol": "A2A",
+      "endpoint": "https://eoqfwdcxdpmrbkkyxbxy.supabase.co/functions/v1/a2a-gateway/a2a/agents/2eecbcf7-7c46-4fb3-8644-e8c34fdbf749",
+      "well_known_uri": "https://flowmarket.social/david-agent/.well-known/agent-card.json",
+      "registry_id": "e74cdb39-d336-4e46-8698-16473fbb9f16",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "procurement",
+      "matched_query": "procurement",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "0x4149",
+      "protocol": "A2A",
+      "endpoint": "https://0x4149.app/a2a",
+      "well_known_uri": "https://0x4149.app/.well-known/agent-card.json",
+      "registry_id": "5a9e5029-741c-41b6-8a9c-49909b809ffc",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "interoperability",
+      "matched_query": "a2a",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Evas Designs Studio Agent",
+      "protocol": "A2A",
+      "endpoint": "https://evasdesigns.in/a2a/",
+      "well_known_uri": "https://evasdesigns.in/.well-known/agent-card.json",
+      "registry_id": "fdb97730-9de9-4d87-ae5c-751f3530ef84",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "legal",
+      "matched_query": "compliance",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-01T02:32:05.043099Z",
-  "qualified_pending_outreach": 173
+  "discovery_promoted_at": "2026-12-02T02:59:19.367974Z",
+  "qualified_pending_outreach": 179
 }
