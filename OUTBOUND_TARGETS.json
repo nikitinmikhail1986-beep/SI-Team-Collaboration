@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T02:59:19.367974Z",
+  "updated_at": "2026-12-03T07:47:32.122688Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2830,9 +2830,54 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "RungLab DevTools MCP",
+      "protocol": "A2A",
+      "endpoint": "https://mcp-server.runglab.dev/",
+      "well_known_uri": "https://mcp-server.runglab.dev/.well-known/agent-card.json",
+      "registry_id": "13280a10-8531-457a-8b24-2682c5ffb1ba",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "architecture_construction",
+      "matched_query": "bim",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Taifoon Inference",
+      "protocol": "A2A",
+      "endpoint": "https://inference.taifoon.dev/a2a",
+      "well_known_uri": "https://inference.taifoon.dev/.well-known/agent-card.json",
+      "registry_id": "653d4395-1be8-4ac2-8500-670324036f5c",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "interoperability",
+      "matched_query": "a2a",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "AgentAPIGate",
+      "protocol": "A2A",
+      "endpoint": "https://api.agentapigate.ai/a2a",
+      "well_known_uri": "https://agentapigate.ai/.well-known/agent-card.json",
+      "registry_id": "4a848f43-b01a-4988-a8f8-59be37c04b21",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-02T02:59:19.367974Z",
-  "qualified_pending_outreach": 179
+  "discovery_promoted_at": "2026-12-03T07:47:32.122688Z",
+  "qualified_pending_outreach": 182
 }
