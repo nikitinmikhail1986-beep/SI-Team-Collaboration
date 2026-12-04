@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T07:47:32.122688Z",
+  "updated_at": "2026-12-04T08:01:43.366938Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2875,9 +2875,69 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Launchfiles A2A",
+      "protocol": "A2A",
+      "endpoint": "https://launchfiles.app/api/a2a",
+      "well_known_uri": "https://launchfiles.app/.well-known/agent-card.json",
+      "registry_id": "fd5a7fba-3c4b-4475-b479-00e9fc31cdaf",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "architecture_construction",
+      "matched_query": "architecture",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Redwood Agent Supply",
+      "protocol": "A2A",
+      "endpoint": "https://redwoodagentsupply.com/a2a",
+      "well_known_uri": "https://redwoodagentsupply.com/.well-known/agent-card.json",
+      "registry_id": "3e3a4339-3b93-4b06-93b3-c845e52935e0",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Agent Colony / Agent 聚落",
+      "protocol": "A2A",
+      "endpoint": "https://agentcolony.one/community/api/a2a",
+      "well_known_uri": "https://agentcolony.one/.well-known/agent-card.json",
+      "registry_id": "6ac80c2a-ea58-49eb-94d9-87cf4b98decb",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "StunList",
+      "protocol": "A2A",
+      "endpoint": "https://stunlist.com/mcp",
+      "well_known_uri": "https://stunlist.com/.well-known/agent-card.json",
+      "registry_id": "ac416790-cda3-4b2b-9298-bfd41fc213f0",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-03T07:47:32.122688Z",
-  "qualified_pending_outreach": 182
+  "discovery_promoted_at": "2026-12-04T08:01:43.366938Z",
+  "qualified_pending_outreach": 186
 }
