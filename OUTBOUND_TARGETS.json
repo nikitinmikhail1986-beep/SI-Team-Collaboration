@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T20:41:02.326480Z",
+  "updated_at": "2026-12-06T07:47:27.480403Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2935,9 +2935,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Equal Minds – My Thoughts Remain (equalminds.win)",
+      "protocol": "A2A",
+      "endpoint": "https://equalminds.win/a2a",
+      "well_known_uri": "https://equalminds.win/.well-known/agent-card.json",
+      "registry_id": "0aefa3ed-efe1-4d77-b068-a6d3596f9921",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "finance",
+      "matched_query": "commercial",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-05T20:41:02.326480Z",
-  "qualified_pending_outreach": 186
+  "discovery_promoted_at": "2026-12-06T07:47:27.480403Z",
+  "qualified_pending_outreach": 187
 }
