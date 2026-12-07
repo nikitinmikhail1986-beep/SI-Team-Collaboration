@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-06T20:42:00.401458Z",
+  "updated_at": "2026-12-07T08:31:42.214328Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2965,9 +2965,39 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "StallRow",
+      "protocol": "A2A",
+      "endpoint": "https://stall-row.verdictrow.com/",
+      "well_known_uri": "https://stall-row.verdictrow.com/.well-known/agent-card.json",
+      "registry_id": "1bd40794-8727-4ee2-826f-de601dc0fa74",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "verification",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "SYNTHORA — M2M Intelligence Mesh",
+      "protocol": "A2A",
+      "endpoint": "https://api.hergertsynthora.com/a2a",
+      "well_known_uri": "https://api.hergertsynthora.com/.well-known/agent.json",
+      "registry_id": "12500981-2d1e-4f08-b0fe-01f079b134a0",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "architecture_construction",
+      "matched_query": "bim",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-06T20:42:00.401458Z",
-  "qualified_pending_outreach": 188
+  "discovery_promoted_at": "2026-12-07T08:31:42.214328Z",
+  "qualified_pending_outreach": 190
 }
