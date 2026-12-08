@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T02:17:43.034978Z",
+  "updated_at": "2026-12-08T18:45:18.743775Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3055,9 +3055,54 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "TraderMarketCap",
+      "protocol": "A2A",
+      "endpoint": "https://tradermarketcap.com/a2a",
+      "well_known_uri": "https://tradermarketcap.com/.well-known/agent-card.json",
+      "registry_id": "a9a1d33e-e6c1-4288-9a10-6f2b242f1cd5",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "interoperability",
+      "matched_query": "a2a",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Kognai",
+      "protocol": "A2A",
+      "endpoint": "https://www.kognai.ai/v1/a2a",
+      "well_known_uri": "https://www.kognai.ai/.well-known/agent-card.json",
+      "registry_id": "11fade7a-d02d-4be5-bac1-fbe589e83f0d",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Brújula IA",
+      "protocol": "A2A",
+      "endpoint": "https://brujula.minogan.ai/a2a",
+      "well_known_uri": "https://brujula.minogan.ai/.well-known/agent-card.json",
+      "registry_id": "b4b17954-517e-4133-b6a4-ee3109a0d1fc",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "interoperability",
+      "matched_query": "a2a",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-08T02:17:43.034978Z",
-  "qualified_pending_outreach": 194
+  "discovery_promoted_at": "2026-12-08T18:45:18.743775Z",
+  "qualified_pending_outreach": 197
 }
