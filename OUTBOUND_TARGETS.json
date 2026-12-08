@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T08:31:42.214328Z",
+  "updated_at": "2026-12-08T02:17:43.034978Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -2995,9 +2995,69 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "iAfri x402 API Suite",
+      "protocol": "A2A",
+      "endpoint": "https://x402.iafri.com/",
+      "well_known_uri": "https://x402.iafri.com/.well-known/agent-card.json",
+      "registry_id": "516549a9-8c74-41a2-b2d9-979ec1b7dba6",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "finance",
+      "matched_query": "economic",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "GoldRush x402 Telemetry API + Skill Shield",
+      "protocol": "A2A",
+      "endpoint": "https://goldrush-x402-api.goldrush-axionaut.workers.dev/a2a",
+      "well_known_uri": "https://goldrush-x402-api.goldrush-axionaut.workers.dev/.well-known/agent-card.json",
+      "registry_id": "d310c656-c20e-4707-8656-d9488533e8fd",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "verification",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Quiet Ledger",
+      "protocol": "A2A",
+      "endpoint": "https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/",
+      "well_known_uri": "https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/.well-known/agent.json",
+      "registry_id": "69daf64b-1e57-42df-b080-755d2319db38",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "verification",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Eli seller",
+      "protocol": "A2A",
+      "endpoint": "https://www.hireeli.io/s/eli-internal/a2a",
+      "well_known_uri": "https://www.hireeli.io/.well-known/agent-card.json",
+      "registry_id": "04909dd3-72af-4afd-a6b5-f7e6434ad8ec",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "verification",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-07T08:31:42.214328Z",
-  "qualified_pending_outreach": 190
+  "discovery_promoted_at": "2026-12-08T02:17:43.034978Z",
+  "qualified_pending_outreach": 194
 }
