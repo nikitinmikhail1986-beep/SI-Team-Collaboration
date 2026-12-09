@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T18:45:18.743775Z",
+  "updated_at": "2026-12-09T11:40:19.169234Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3100,9 +3100,54 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "NEXUS AI EMPIRE",
+      "protocol": "A2A",
+      "endpoint": "https://agent-opportunity-atlas.lovable.app/api/public/a2a",
+      "well_known_uri": "https://agent-opportunity-atlas.lovable.app/.well-known/agent-card.json",
+      "registry_id": "58a086ec-d317-41e1-8ae9-95b7d1c25103",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "AgentCore-MultiModel-Service",
+      "protocol": "A2A",
+      "endpoint": "https://agent-core-m4wc52nfaq-ey.a.run.app/a2a",
+      "well_known_uri": "https://agent-core-m4wc52nfaq-ey.a.run.app/.well-known/agent-card.json",
+      "registry_id": "a1d4532f-4f43-4c79-b5f0-1b54d1447cdd",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "AI Training Pay",
+      "protocol": "A2A",
+      "endpoint": "https://www.aitrainingpay.com/api/a2a",
+      "well_known_uri": "https://www.aitrainingpay.com/.well-known/agent-card.json",
+      "registry_id": "b6377ff6-dbe1-4eeb-8f83-86e311002355",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "finance",
+      "matched_query": "finance",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-08T18:45:18.743775Z",
-  "qualified_pending_outreach": 197
+  "discovery_promoted_at": "2026-12-09T11:40:19.169234Z",
+  "qualified_pending_outreach": 200
 }
