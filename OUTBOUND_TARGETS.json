@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T15:22:11.562671Z",
+  "updated_at": "2026-12-12T09:44:36.348942Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3175,9 +3175,84 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "x402-agent-gate",
+      "protocol": "A2A",
+      "endpoint": "https://x402-agent-gate.tychebe.workers.dev/a2a",
+      "well_known_uri": "https://x402-agent-gate.tychebe.workers.dev/.well-known/agent-card.json",
+      "registry_id": "54b64e08-aa95-42ba-a6cf-d7468e85e18a",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "verification",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Nano Empire AI",
+      "protocol": "A2A",
+      "endpoint": "https://www.nanoempireai.com/",
+      "well_known_uri": "https://www.nanoempireai.com/.well-known/agent-card.json",
+      "registry_id": "880a5367-50f2-4459-aacd-fe4e260b9aba",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "procurement",
+      "matched_query": "procurement",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Johal Insurance Brokers — Commercial & Property Insurance Quote Requests",
+      "protocol": "A2A",
+      "endpoint": "https://johalinsurancebrokers.com/a2a",
+      "well_known_uri": "https://johalinsurancebrokers.com/.well-known/agent-card.json",
+      "registry_id": "adeae003-0536-4036-97fb-056f6996a357",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Obsidian Matrix Website Check Agent",
+      "protocol": "A2A",
+      "endpoint": "https://audit.obsidianmatrixllc.com/a2a",
+      "well_known_uri": "https://audit.obsidianmatrixllc.com/.well-known/agent-card.json",
+      "registry_id": "60276e02-b856-450e-be01-207483436918",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "NeonLive Agent Intelligence API",
+      "protocol": "A2A",
+      "endpoint": "https://neonlive.appwrite.network/a2a",
+      "well_known_uri": "https://neonlive.appwrite.network/.well-known/agent.json",
+      "registry_id": "3a314bf3-726b-4441-9264-a500eea13ce4",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-11T15:22:11.562671Z",
-  "qualified_pending_outreach": 202
+  "discovery_promoted_at": "2026-12-12T09:44:36.348942Z",
+  "qualified_pending_outreach": 207
 }
