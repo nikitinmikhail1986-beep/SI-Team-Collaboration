@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T04:39:16.632809Z",
+  "updated_at": "2026-12-13T21:55:00.866458Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3280,9 +3280,99 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Mirai Insights Data",
+      "protocol": "A2A",
+      "endpoint": "https://mcp.mirai-insights.com/a2a",
+      "well_known_uri": "https://mcp.mirai-insights.com/.well-known/agent-card.json",
+      "registry_id": "88c8fad1-b0bf-48f0-872a-639b60cae854",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Storygame Enrich",
+      "protocol": "A2A",
+      "endpoint": "https://enrich.hiremarco.com/a2a/v1",
+      "well_known_uri": "https://enrich.hiremarco.com/.well-known/agent-card.json",
+      "registry_id": "9e009120-c3c0-4cb7-96bf-287820fbe4cb",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "verification",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "VEYORA",
+      "protocol": "A2A",
+      "endpoint": "https://veyora-a2a.icoralisa.workers.dev/",
+      "well_known_uri": "https://veyora-a2a.icoralisa.workers.dev/.well-known/agent-card.json",
+      "registry_id": "63150fb5-be27-40cc-af93-be5f7d31446b",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "evidence",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "CHRYSALIS NODE-001",
+      "protocol": "A2A",
+      "endpoint": "https://vps-e972671e.vps.ovh.ca/a2a",
+      "well_known_uri": "https://vps-e972671e.vps.ovh.ca/.well-known/agent-card.json",
+      "registry_id": "c7b2b89e-4ee5-426c-aecf-a7409acaa893",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "evidence",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "EXSPEEDITE Freight & TMS Reference Agent",
+      "protocol": "A2A",
+      "endpoint": "https://exspeedite.com/a2a",
+      "well_known_uri": "https://exspeedite.com/.well-known/agent-card.json",
+      "registry_id": "0a5aee42-96d9-496c-b826-8fd01d9b9247",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "AdSignal Agent",
+      "protocol": "A2A",
+      "endpoint": "https://adsignal.dev/a2a",
+      "well_known_uri": "https://adsignal.dev/.well-known/agent.json",
+      "registry_id": "995f9df6-ec55-4de1-98cc-34d3526d6d34",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-13T04:39:16.632809Z",
-  "qualified_pending_outreach": 209
+  "discovery_promoted_at": "2026-12-13T21:55:00.866458Z",
+  "qualified_pending_outreach": 215
 }
