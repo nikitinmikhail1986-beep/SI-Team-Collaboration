@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T14:28:28.818456Z",
+  "updated_at": "2026-12-15T14:08:23.200942Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3520,9 +3520,54 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "FTL Atomic LP & Composer Agent",
+      "protocol": "A2A",
+      "endpoint": "https://ftl.holosol.xyz/a2a",
+      "well_known_uri": "https://ftl.holosol.xyz/.well-known/agent-card.json",
+      "registry_id": "c8bb1941-23d8-43a8-8725-af2023cbd1e7",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "audit",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Vibe API Hub",
+      "protocol": "A2A",
+      "endpoint": "https://vibeapihub.com/a2a",
+      "well_known_uri": "https://vibeapihub.com/.well-known/agent-card.json",
+      "registry_id": "b0c4d713-5e64-4b42-91c9-0d7a1c0a69a6",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Dialu.hu",
+      "protocol": "A2A",
+      "endpoint": "https://dialu.hu/a2a",
+      "well_known_uri": "https://dialu.hu/.well-known/agent-card.json",
+      "registry_id": "510022d0-20f1-421a-8649-c74025260a17",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-14T14:28:28.818456Z",
-  "qualified_pending_outreach": 225
+  "discovery_promoted_at": "2026-12-15T14:08:23.200942Z",
+  "qualified_pending_outreach": 228
 }
