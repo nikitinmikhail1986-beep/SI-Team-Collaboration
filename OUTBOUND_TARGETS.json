@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T14:08:23.200942Z",
+  "updated_at": "2026-12-16T08:41:32.677129Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3565,9 +3565,39 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "FetchDelta",
+      "protocol": "A2A",
+      "endpoint": "https://fetchdelta.com/a2a",
+      "well_known_uri": "https://fetchdelta.com/.well-known/agent-card.json",
+      "registry_id": "db05083a-d722-413c-bf32-e20a76c9dc8f",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Aether",
+      "protocol": "A2A",
+      "endpoint": "https://mcp.aethchain.org/a2a",
+      "well_known_uri": "https://explorer.aethchain.org/.well-known/agent-card.json",
+      "registry_id": "036b80c5-0448-4303-9e73-3d455301b211",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "interoperability",
+      "matched_query": "a2a",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-15T14:08:23.200942Z",
-  "qualified_pending_outreach": 228
+  "discovery_promoted_at": "2026-12-16T08:41:32.677129Z",
+  "qualified_pending_outreach": 230
 }
