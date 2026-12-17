@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T21:13:05.473652Z",
+  "updated_at": "2026-12-17T06:05:43.641934Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3610,9 +3610,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "AIPayGen",
+      "protocol": "A2A",
+      "endpoint": "https://aipaygen.com/a2a",
+      "well_known_uri": "https://aipaygen.com/.well-known/agent-card.json",
+      "registry_id": "4e645b7d-3d45-41c5-ba68-480bf00a13c3",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-16T21:13:05.473652Z",
-  "qualified_pending_outreach": 231
+  "discovery_promoted_at": "2026-12-17T06:05:43.641934Z",
+  "qualified_pending_outreach": 232
 }

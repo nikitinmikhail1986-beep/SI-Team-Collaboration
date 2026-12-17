@@ -1,10 +1,66 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-16T21:13:05.427383+00:00",
+  "generated_at": "2026-12-17T06:05:43.579221+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
   "candidates": [
+    {
+      "agent_name": "AIPayGen",
+      "author": "AIPayGen",
+      "gap": "independent_review",
+      "matched_query": "review",
+      "well_known_uri": "https://aipaygen.com/.well-known/agent-card.json",
+      "endpoint": "https://aipaygen.com/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "find_agent_resources",
+        "dns_lookup",
+        "generate_image",
+        "token_report",
+        "search_marketplace",
+        "find_tool",
+        "find_tool_pro",
+        "register_agent",
+        "run_skill",
+        "text_utils",
+        "jwt_decode",
+        "data_convert",
+        "date_calc",
+        "time_zone",
+        "country_info",
+        "math_calc",
+        "language_detect",
+        "favicon",
+        "ens_lookup",
+        "vat_check",
+        "sanctions_name_check",
+        "book_search",
+        "economic_data",
+        "weather_alerts",
+        "product_lookup",
+        "currency_convert",
+        "public_holidays",
+        "wikipedia",
+        "hacker_news",
+        "package_info",
+        "ip_lookup",
+        "redirect_check",
+        "earthquakes",
+        "crypto_price",
+        "dex_token",
+        "wallet_balance",
+        "gas_price",
+        "market_brief",
+        "news_search",
+        "qr_code"
+      ],
+      "registry_id": "4e645b7d-3d45-41c5-ba68-480bf00a13c3",
+      "status": "discovered",
+      "authority": "none"
+    },
     {
       "agent_name": "Mirai Insights Data",
       "author": "Mirai Insights (Pty) Ltd",
@@ -541,12 +597,12 @@
         "d-prog-g7mvcm9y-swap-via-pumpswap-prog-pfeeux",
         "d-prog-provf4pm-swap-tob-enhanced",
         "d-prog-lyc8yiis-claim-incentives",
-        "d-prog-mfv2hwf3-lending-account-borrow",
         "d-meteora-damm-v2-swap2",
-        "d-jupiter-v6-shared-accounts-route-v2",
         "d-prog-ghosty4z-sweep-fees",
-        "d-meteora-dlmm-swap2",
-        "d-raydium-clmm-swap-v2"
+        "d-prog-mfv2hwf3-lending-account-borrow",
+        "d-jupiter-v6-shared-accounts-route-v2",
+        "d-raydium-clmm-swap-v2",
+        "d-meteora-dlmm-swap2"
       ],
       "registry_id": "c8bb1941-23d8-43a8-8725-af2023cbd1e7",
       "status": "discovered",
@@ -1156,6 +1212,34 @@
       "authority": "none"
     },
     {
+      "agent_name": "AgentAPIGate",
+      "author": "Unknown",
+      "gap": "finance",
+      "matched_query": "finance",
+      "well_known_uri": "https://agentapigate.ai/.well-known/agent-card.json",
+      "endpoint": "https://api.agentapigate.ai/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "find_endpoint",
+        "quote",
+        "sandbox_preview",
+        "agentapigate-mcp-hub",
+        "agentapigate-x",
+        "agentapigate-search",
+        "agentapigate-social",
+        "agentapigate-commerce",
+        "agentapigate-b2b",
+        "agentapigate-finance",
+        "agentapigate-local",
+        "agentapigate-intel"
+      ],
+      "registry_id": "4a848f43-b01a-4988-a8f8-59be37c04b21",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "FetchDelta",
       "author": "FetchDelta",
       "gap": "independent_review",
@@ -1175,7 +1259,8 @@
         "fetchdelta_weather",
         "fetchdelta_gpu_prices",
         "fetchdelta_gpu_history",
-        "fetchdelta_gpu_series"
+        "fetchdelta_gpu_series",
+        "data-qa"
       ],
       "registry_id": "db05083a-d722-413c-bf32-e20a76c9dc8f",
       "status": "discovered",
@@ -1308,6 +1393,30 @@
       "authority": "none"
     },
     {
+      "agent_name": "ZivTrack",
+      "author": "ZivTrack",
+      "gap": "legal",
+      "matched_query": "legal",
+      "well_known_uri": "https://zivtrack.com/.well-known/agent-card.json",
+      "endpoint": "https://zivtrack.com/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "app_overview",
+        "pricing",
+        "coaching_offers",
+        "faq",
+        "contact",
+        "search_site",
+        "get_page",
+        "list_pages"
+      ],
+      "registry_id": "b397f199-a8b9-4d65-a5f0-215de55dd5aa",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "ShipBastion Security & x402 Hub",
       "author": "OmniForge · Agent Arena Studio",
       "gap": "legal",
@@ -1398,29 +1507,6 @@
         "list_place_numbers"
       ],
       "registry_id": "0ae41505-ff11-49b5-9679-293a4694cc29",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "Dialu.de",
-      "author": "Dialu.de",
-      "gap": "independent_review",
-      "matched_query": "review",
-      "well_known_uri": "https://dialu.de/.well-known/agent-card.json",
-      "endpoint": "https://dialu.de/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "ask",
-        "lookup_number",
-        "get_reviews",
-        "latest_reviews",
-        "most_searched_numbers",
-        "list_places",
-        "list_place_numbers"
-      ],
-      "registry_id": "ce7d385c-70a6-47ad-88be-884e765435fb",
       "status": "discovered",
       "authority": "none"
     },
@@ -1540,6 +1626,29 @@
       "authority": "none"
     },
     {
+      "agent_name": "Dialu.de",
+      "author": "Dialu.de",
+      "gap": "interoperability",
+      "matched_query": "mcp",
+      "well_known_uri": "https://dialu.de/.well-known/agent-card.json",
+      "endpoint": "https://dialu.de/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "ce7d385c-70a6-47ad-88be-884e765435fb",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "Vizier",
       "author": "Vassiliy Lakhonin",
       "gap": "independent_review",
@@ -1624,72 +1733,6 @@
         "info"
       ],
       "registry_id": "4de1a3ce-67ad-4804-97cd-70bb3b5f7d90",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "EXSPEEDITE Freight & TMS Reference Agent",
-      "author": "Exspeedite LLC",
-      "gap": "legal",
-      "matched_query": "compliance",
-      "well_known_uri": "https://exspeedite.com/.well-known/agent-card.json",
-      "endpoint": "https://exspeedite.com/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "exspeedite-ai-2026-voice-ocr-shield",
-        "fmcsa-carrier-lookup",
-        "edi-x12-freight-decoder",
-        "freight-margin-lfd-tco-calculators",
-        "tms-architecture-readiness-and-evaluation",
-        "us-canada-cross-border-ifta-fx-gateways"
-      ],
-      "registry_id": "0a5aee42-96d9-496c-b826-8fd01d9b9247",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "NeonLive Agent Intelligence API",
-      "author": "NeonLive",
-      "gap": "legal",
-      "matched_query": "compliance",
-      "well_known_uri": "https://neonlive.appwrite.network/.well-known/agent.json",
-      "endpoint": "https://neonlive.appwrite.network/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "x402-preflight-safety",
-        "token-risk-analysis",
-        "wallet-intelligence",
-        "compaction-loss-auditor",
-        "ssrf-safe-extract",
-        "agent-endpoint-verifier"
-      ],
-      "registry_id": "3a314bf3-726b-4441-9264-a500eea13ce4",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "YourAITools",
-      "author": "YourAITools",
-      "gap": "legal",
-      "matched_query": "compliance",
-      "well_known_uri": "https://youraitools.co/.well-known/agent-card.json",
-      "endpoint": "https://api.youraitools.co/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "read_url",
-        "scan_text",
-        "screen_address",
-        "check_package",
-        "check_x402_endpoint",
-        "find_paid_api"
-      ],
-      "registry_id": "177ed5a0-a1dd-46ec-ad83-ab8dcc6b8531",
       "status": "discovered",
       "authority": "none"
     }
