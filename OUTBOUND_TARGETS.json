@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T05:36:25.835931Z",
+  "updated_at": "2026-12-18T12:59:19.144405Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3685,9 +3685,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Engagemii Agent Guide",
+      "protocol": "A2A",
+      "endpoint": "https://api.engagemii.com/api/agents/guide/a2a",
+      "well_known_uri": "https://api.engagemii.com/api/agents/guide/agent-card.json",
+      "registry_id": "499d97e3-cd16-45f2-8b3b-c58cb3f6b94a",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-18T05:36:25.835931Z",
-  "qualified_pending_outreach": 236
+  "discovery_promoted_at": "2026-12-18T12:59:19.144405Z",
+  "qualified_pending_outreach": 237
 }
