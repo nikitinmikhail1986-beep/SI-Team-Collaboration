@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T22:14:28.670660Z",
+  "updated_at": "2026-12-18T05:36:25.835931Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3640,9 +3640,54 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Suprsonic",
+      "protocol": "A2A",
+      "endpoint": "https://suprsonic.ai/a2a",
+      "well_known_uri": "https://suprsonic.ai/.well-known/agent-card.json",
+      "registry_id": "48311c8f-04be-4b7d-ad49-1b6ba52d6ed5",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "independent_review",
+      "matched_query": "review",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "LC StudioS FOCUS Gateway",
+      "protocol": "A2A",
+      "endpoint": "https://lcstudios.tv/a2a",
+      "well_known_uri": "https://lcstudios.tv/.well-known/agent-card.json",
+      "registry_id": "3bbc8105-0e54-4c29-8610-3a4943d51e25",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "procurement",
+      "matched_query": "procurement",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
+    },
+    {
+      "name": "Sanshun",
+      "protocol": "A2A",
+      "endpoint": "https://agent-pipe.hengliu63.workers.dev/a2a",
+      "well_known_uri": "https://agent-pipe.hengliu63.workers.dev/.well-known/agent-card.json",
+      "registry_id": "1c0261c3-5ade-462f-b4cd-4c6c3298c98f",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "procurement",
+      "matched_query": "procurement",
+      "uptime_percentage": 100.0,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-17T22:14:28.670660Z",
-  "qualified_pending_outreach": 233
+  "discovery_promoted_at": "2026-12-18T05:36:25.835931Z",
+  "qualified_pending_outreach": 236
 }
