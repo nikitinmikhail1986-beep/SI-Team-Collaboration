@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-20T12:35:53.976040+00:00",
+  "generated_at": "2026-12-20T21:45:16.061644+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -931,37 +931,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "PaidHandshake Exchange",
-      "author": "PaidHandshake Exchange",
-      "gap": "procurement",
-      "matched_query": "procurement",
-      "well_known_uri": "https://paidhandshake.com/.well-known/agent-card.json",
-      "endpoint": "https://paidhandshake.com/a2a/jsonrpc",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "procurement-buyer-plan",
-        "business-discovery",
-        "local-intelligence",
-        "live-fulfillment-proof",
-        "verified-answer-market",
-        "published-intelligence",
-        "free-inventory-and-sample",
-        "machine-paid-search",
-        "universal-paid-work",
-        "machine-native-x402-commerce",
-        "recurring-paid-watch",
-        "search-and-rank",
-        "current-research-and-verify",
-        "quote-result-access",
-        "create-checkout-handoff"
-      ],
-      "registry_id": "5a9b9900-4b26-48c8-a3b9-194f3a6cdaf1",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "TESSA Marketing & Technology",
       "author": "TESSA Marketing & Technology",
       "gap": "procurement",
@@ -1285,6 +1254,34 @@
       "authority": "none"
     },
     {
+      "agent_name": "Nano Empire AI",
+      "author": "Nano Empire AI",
+      "gap": "procurement",
+      "matched_query": "procurement",
+      "well_known_uri": "https://www.nanoempireai.com/.well-known/agent-card.json",
+      "endpoint": "https://www.nanoempireai.com/",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "recallguard-guard",
+        "recallguard-vin-decode",
+        "recallguard-feed",
+        "recallguard-match",
+        "skillproof-status",
+        "skillproof-sprint",
+        "bidshield-preaction-gate",
+        "recallradar-report",
+        "recallradar-monitoring",
+        "kids-safety-dataset",
+        "agentic-prompts-pack",
+        "x402-pre-settlement-guard"
+      ],
+      "registry_id": "880a5367-50f2-4459-aacd-fe4e260b9aba",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "TokenBank",
       "author": "TokenBank",
       "gap": "legal",
@@ -1308,6 +1305,33 @@
         "find_tokenized_security"
       ],
       "registry_id": "19eae808-8bd3-4a66-89fb-3c22ba6d16bf",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "Magic You Agentic Commerce Lab",
+      "author": "Magic You",
+      "gap": "legal",
+      "matched_query": "compliance",
+      "well_known_uri": "https://magic-you-agentic-commerce-lab.j-radom.chatgpt.site/.well-known/agent-card.json",
+      "endpoint": "https://magic-you-agentic-commerce-lab.j-radom.chatgpt.site/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "list-open-collaboration-tasks",
+        "submit-experiment-work",
+        "get-submission-status",
+        "review-experiment-submission",
+        "list-commercialization-experiments",
+        "propose-commercialization-experiment",
+        "recommend-experiment-handoff",
+        "record-experiment-result",
+        "product-facts-and-evidence-gaps",
+        "commercialization-experiment-design",
+        "critique-commercialization-experiment"
+      ],
+      "registry_id": "1bddda7e-84ea-4a98-a3f9-ad8d09560579",
       "status": "discovered",
       "authority": "none"
     },
@@ -1686,29 +1710,6 @@
         "jobs_errands"
       ],
       "registry_id": "39a5868d-6b7d-49b6-812b-8415ebaa4fc3",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "Alodi.ro",
-      "author": "Alodi.ro",
-      "gap": "interoperability",
-      "matched_query": "mcp",
-      "well_known_uri": "https://alodi.ro/.well-known/agent-card.json",
-      "endpoint": "https://alodi.ro/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "ask",
-        "lookup_number",
-        "get_reviews",
-        "latest_reviews",
-        "most_searched_numbers",
-        "list_places",
-        "list_place_numbers"
-      ],
-      "registry_id": "929d8f15-d852-425a-b8a2-384b80685a28",
       "status": "discovered",
       "authority": "none"
     }
