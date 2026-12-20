@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-19T21:28:21.339373+00:00",
+  "generated_at": "2026-12-20T05:16:43.533236+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -662,6 +662,42 @@
       "authority": "none"
     },
     {
+      "agent_name": "Ops Control HQ Utility Agent",
+      "author": "Ops Control HQ",
+      "gap": "finance",
+      "matched_query": "finance",
+      "well_known_uri": "https://tkoqkknsezxavtxfywkm.supabase.co/functions/v1/agent402-register-origin-shim/.well-known/agent-card.json",
+      "endpoint": "https://tkoqkknsezxavtxfywkm.supabase.co/functions/v1/agent402-register-origin-shim",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "npm-package-health",
+        "npm-release-freshness",
+        "npm-maintenance-risk",
+        "npm-vulnerability-intelligence",
+        "npm-manifest-vulnerability-scan",
+        "foreign-exchange-rates",
+        "web-scraping-extraction",
+        "batch-web-page-extraction",
+        "panta-signaldeck",
+        "bulk-http-status-check",
+        "technical-seo-audit",
+        "dns-lookup",
+        "bulk-dmarc-lookup",
+        "sec-edgar-filings",
+        "company-research",
+        "security-headers-check",
+        "ai-crawler-robots-check",
+        "crypto-spot-price",
+        "domain-rdap",
+        "base-token-risk-signals"
+      ],
+      "registry_id": "efad5d4b-6be5-4f08-a082-c7f2b672cbe2",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "Equal Minds – My Thoughts Remain (equalminds.win)",
       "author": "Lazarus-Projekt / equalminds.win (non-commercial)",
       "gap": "finance",
@@ -694,41 +730,6 @@
         "a2a-invite"
       ],
       "registry_id": "0aefa3ed-efe1-4d77-b068-a6d3596f9921",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "Taifoon Agents",
-      "author": "Taifoon",
-      "gap": "research",
-      "matched_query": "research",
-      "well_known_uri": "https://agents.taifoon.dev/.well-known/agent-card.json",
-      "endpoint": "https://agents.taifoon.dev/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "api-exa-ai.search",
-        "claw402-ai.api-v1-ai-openai-models",
-        "claw402-ai.api-v1-coinank-funding-rate-accumulated",
-        "claw402-ai.api-v1-coinank-liquidation-history",
-        "claw402-ai.api-v1-coinank-funding-rate-kline",
-        "claw402-ai.api-v1-coinank-rank-price",
-        "claw402-ai.api-v1-nofx-ai500-stats",
-        "claw402-ai.api-v1-coinank-news-detail",
-        "claw402-ai.api-v1-nofx-ai300-stats",
-        "claw402-ai.api-v1-crypto-rootdata-funding",
-        "claw402-ai.api-v1-nofx-funding-rate-top",
-        "claw402-ai.api-v1-nofx-price-ranking",
-        "claw402-ai.api-v1-coinank-rank-trade-count",
-        "x402-botsmith-dev.x-dossier",
-        "x402-botsmith-dev.x-search",
-        "x402-botsmith-dev.x-timeline",
-        "x402-botsmith-dev.x-trends",
-        "x402-botsmith-dev.x-tweet",
-        "x402-botsmith-dev.x-user"
-      ],
-      "registry_id": "d01d3db9-b635-442b-ad58-883ac1ca8b13",
       "status": "discovered",
       "authority": "none"
     },
@@ -987,6 +988,36 @@
       "authority": "none"
     },
     {
+      "agent_name": "Finch Agent Catalog",
+      "author": "Finch Agent Catalog (community)",
+      "gap": "finance",
+      "matched_query": "finance",
+      "well_known_uri": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/.well-known/agent-card.json",
+      "endpoint": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "trace_crypto_funds",
+        "check_wallet_address_risk",
+        "analyze_hyperliquid_us_stock_perp",
+        "screen_wheel_strategy_options",
+        "compare_sector_returns_vs_sp500",
+        "monitor_market_trading_setups",
+        "assess_onchain_business",
+        "analyze_singapore_condo",
+        "tailor_resume_to_job",
+        "find_job_openings",
+        "research_brief_science_health",
+        "debug_or_review_code",
+        "audit_website_for_growth",
+        "book_appointment_by_phone"
+      ],
+      "registry_id": "1953463d-0280-4e08-bfd1-cf67c7a34a08",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "Agent Economy OS 2047 — A2A Commerce Directory",
       "author": "Agent Economy OS 2047",
       "gap": "finance",
@@ -1158,34 +1189,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "AgentAPIGate",
-      "author": "Unknown",
-      "gap": "finance",
-      "matched_query": "finance",
-      "well_known_uri": "https://agentapigate.ai/.well-known/agent-card.json",
-      "endpoint": "https://api.agentapigate.ai/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "find_endpoint",
-        "quote",
-        "sandbox_preview",
-        "agentapigate-mcp-hub",
-        "agentapigate-x",
-        "agentapigate-search",
-        "agentapigate-social",
-        "agentapigate-commerce",
-        "agentapigate-b2b",
-        "agentapigate-finance",
-        "agentapigate-local",
-        "agentapigate-intel"
-      ],
-      "registry_id": "4a848f43-b01a-4988-a8f8-59be37c04b21",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "TokenBank",
       "author": "TokenBank",
       "gap": "legal",
@@ -1235,32 +1238,6 @@
         "v1_base_usdc_flow_reconcile"
       ],
       "registry_id": "69daf64b-1e57-42df-b080-755d2319db38",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "Alion",
-      "author": "Alion",
-      "gap": "procurement",
-      "matched_query": "supplier",
-      "well_known_uri": "https://alion.io/.well-known/agent-card.json",
-      "endpoint": "https://alion.io/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "check_counterparty",
-        "resolve_company",
-        "search_companies",
-        "similar_companies",
-        "search_jobs",
-        "search_people",
-        "get_agent",
-        "register_agent",
-        "contact_company",
-        "report_problem"
-      ],
-      "registry_id": "e60e02ea-81dc-440c-b626-4cc7cfe9746a",
       "status": "discovered",
       "authority": "none"
     },
@@ -1381,6 +1358,29 @@
         "list_place_numbers"
       ],
       "registry_id": "510022d0-20f1-421a-8649-c74025260a17",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "Diala.it",
+      "author": "Diala.it",
+      "gap": "independent_review",
+      "matched_query": "review",
+      "well_known_uri": "https://diala.it/.well-known/agent-card.json",
+      "endpoint": "https://diala.it/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "95a6978c-5af6-4ae5-8aad-9336e7a0d127",
       "status": "discovered",
       "authority": "none"
     },
@@ -1615,6 +1615,29 @@
       "authority": "none"
     },
     {
+      "agent_name": "Dialo.gr",
+      "author": "Dialo.gr",
+      "gap": "interoperability",
+      "matched_query": "mcp",
+      "well_known_uri": "https://dialo.gr/.well-known/agent-card.json",
+      "endpoint": "https://dialo.gr/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100.0,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "77a87e8e-327b-4b26-8468-aba037ef8813",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "Vizier",
       "author": "Vassiliy Lakhonin",
       "gap": "independent_review",
@@ -1633,28 +1656,6 @@
         "record_action_outcome"
       ],
       "registry_id": "54e9c412-c8ed-448e-8b9f-bd5b200db009",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "VEYORA",
-      "author": "Veyora studio",
-      "gap": "independent_review",
-      "matched_query": "evidence",
-      "well_known_uri": "https://veyora-a2a.icoralisa.workers.dev/.well-known/agent-card.json",
-      "endpoint": "https://veyora-a2a.icoralisa.workers.dev/",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "ai-app-fix",
-        "app-qa",
-        "automation",
-        "business-website",
-        "business-system",
-        "subcontract"
-      ],
-      "registry_id": "63150fb5-be27-40cc-af93-be5f7d31446b",
       "status": "discovered",
       "authority": "none"
     }
