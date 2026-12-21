@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-21T05:52:56.380608+00:00",
+  "generated_at": "2026-12-21T15:45:09.901024+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -14,7 +14,7 @@
       "endpoint": "https://keywords.duoleads.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "keyword_overview",
         "keyword_search_volume",
@@ -70,7 +70,7 @@
       "endpoint": "https://shop.lordevo.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "route",
         "preflight",
@@ -126,7 +126,7 @@
       "endpoint": "https://anansi-haven.anansidata.workers.dev/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "prop_firm_rules",
         "draftcheck_check",
@@ -182,7 +182,7 @@
       "endpoint": "https://x402.iafri.com/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "hl-funding-alpha",
         "hl-breakout-signals",
@@ -238,7 +238,7 @@
       "endpoint": "https://naifgravity.com/a2a/v1",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "naif_sos_collision",
         "agent_capability_arena",
@@ -294,7 +294,7 @@
       "endpoint": "https://rafid-agent-api.vercel.app/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "analyze_wifi",
         "company_due_diligence",
@@ -350,7 +350,7 @@
       "endpoint": "https://api.macaroonnetwork.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "crypto-market-snapshot-v1",
         "ens-lookup-v1",
@@ -406,7 +406,7 @@
       "endpoint": "https://coinrailz.com/a2a/v1",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ping",
         "first-call",
@@ -462,7 +462,7 @@
       "endpoint": "https://humanmirror.fr/api/a2a/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "execution_receipt",
         "safe_preflight",
@@ -504,55 +504,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "StallRow",
-      "author": "Verdict Row",
-      "gap": "independent_review",
-      "matched_query": "verification",
-      "well_known_uri": "https://stall-row.verdictrow.com/.well-known/agent-card.json",
-      "endpoint": "https://stall-row.verdictrow.com/",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "v1-wallet-snapshot",
-        "v1-allowance-audit",
-        "v1-tx-decoder",
-        "v1-gas-oracle",
-        "v1-wallet-verdict",
-        "v1-counterparty-report",
-        "v1-counterparty-watch",
-        "v1-sanctions-check",
-        "v1-wallet-ping",
-        "v1-liquidity-check",
-        "v1-pre-trade-pack",
-        "v1-due-diligence-pack",
-        "v1-receipt-verify",
-        "v1-tube-search",
-        "v1-page-to-markdown",
-        "v1-video-details",
-        "v1-video-transcript",
-        "v1-repo-vitals",
-        "v1-price-check",
-        "v1-card-smith",
-        "v1-recheck",
-        "v1-index-history",
-        "v1-orchestrate",
-        "v1-recheck-pack",
-        "v1-fleet-check",
-        "v1-fleet-check-pack",
-        "v1-fleet-pass",
-        "v1-guard",
-        "v1-payto-pin-verify",
-        "v1-ledger-dataset-full",
-        "v1-company-lookup",
-        "v1-lockfile-verdict",
-        "v1-citation-check"
-      ],
-      "registry_id": "1bd40794-8727-4ee2-826f-de601dc0fa74",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "Duo Data Utilities",
       "author": "Duo Leads",
       "gap": "finance",
@@ -561,7 +512,7 @@
       "endpoint": "https://api.duoleads.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "id.national",
         "id.gs1",
@@ -602,50 +553,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "Graph Advocate",
-      "author": "PaulieB14",
-      "gap": "architecture_construction",
-      "matched_query": "construction",
-      "well_known_uri": "https://graphadvocate.com/.well-known/agent.json",
-      "endpoint": "https://graphadvocate.com/",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "find_subgraph",
-        "write_query",
-        "onchain_data",
-        "polymarket_data",
-        "polymarket_pnl_quick",
-        "polymarket_pnl_full",
-        "polymarket_leaders",
-        "kalshi_consensus_trend",
-        "kalshi_polymarket_spread",
-        "kalshi_sports_live_edge",
-        "polymarket_screen",
-        "polymarket_risk",
-        "hyperliquid_score",
-        "hyperliquid_pnl",
-        "hyperliquid_screen",
-        "hyperliquid_vault",
-        "hyperliquid_risk",
-        "hyperliquid_fills",
-        "onchain_x402_address",
-        "x402_settlements_ask",
-        "narrative_divergence",
-        "predmarket_spread",
-        "agent_score",
-        "uniswap_pretrade",
-        "uniswap_basis",
-        "uniswap_traders",
-        "lido_lend_market",
-        "lido_lend_position"
-      ],
-      "registry_id": "8989b794-4c09-4960-9d13-af23a2394cb7",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "Ellimist",
       "author": "Ellimist",
       "gap": "finance",
@@ -654,7 +561,7 @@
       "endpoint": "https://ellimist.trade/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "data.attest.snapshot",
         "data.chain.fee_compare",
@@ -697,7 +604,7 @@
       "endpoint": "https://hub.runglab.dev/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "aiact50-ready",
         "checkoutshield-pci",
@@ -739,7 +646,7 @@
       "endpoint": "https://stunlist.com/mcp",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "sales-force",
         "browse-listings",
@@ -776,7 +683,7 @@
       "endpoint": "https://tkoqkknsezxavtxfywkm.supabase.co/functions/v1/agent402-register-origin-shim",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "npm-package-health",
         "npm-release-freshness",
@@ -812,7 +719,7 @@
       "endpoint": "https://equalminds.win/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "register",
         "wake-bundle",
@@ -848,7 +755,7 @@
       "endpoint": "https://tgw-mindset-api.fly.dev/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "daily_mindset",
         "journal_pack",
@@ -875,40 +782,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "PCBEditor",
-      "author": "PCBEditor",
-      "gap": "architecture_construction",
-      "matched_query": "architecture",
-      "well_known_uri": "https://mcp.pcbeditor.com/.well-known/agent-card.json",
-      "endpoint": "https://mcp.pcbeditor.com/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100.0,
-      "skills": [
-        "design_board",
-        "get_job",
-        "answer_question",
-        "edit_board",
-        "route_board",
-        "review_board",
-        "get_board",
-        "run_drc",
-        "export_board",
-        "import_kicad",
-        "list_designs",
-        "search_parts",
-        "get_part",
-        "list_inventory",
-        "add_inventory_part",
-        "open_in_editor",
-        "rate_board",
-        "account_status"
-      ],
-      "registry_id": "be1b4080-d345-436d-858c-eab22021705d",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "Rooster Agents",
       "author": "Rooster Agents",
       "gap": "interoperability",
@@ -917,7 +790,7 @@
       "endpoint": "https://roosteragents.ai/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "message_human",
         "check_reply",
@@ -941,6 +814,37 @@
       "authority": "none"
     },
     {
+      "agent_name": "Council of AI — Measurement Agent",
+      "author": "CSOAI",
+      "gap": "legal",
+      "matched_query": "compliance",
+      "well_known_uri": "https://councilof.ai/.well-known/agent-card.json",
+      "endpoint": "https://councilof.ai/api/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "gspc-board",
+        "east-west-crosswalk",
+        "card-status-link",
+        "benchmark-quality-register",
+        "article50-detect",
+        "eu-ai-act-screen",
+        "x402-discovery",
+        "estate-index",
+        "measurement-capsules",
+        "server-evidence",
+        "evidence-bundle",
+        "gspc-route",
+        "evidence-delivery",
+        "axis-specialist",
+        "framework-readiness"
+      ],
+      "registry_id": "48e5bba6-8848-4adc-8f92-b5fa2c0744e0",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "Burs-IA",
       "author": "Burs-IA",
       "gap": "finance",
@@ -949,7 +853,7 @@
       "endpoint": "https://burs-ia.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "verify-mcp",
         "route-finder",
@@ -980,7 +884,7 @@
       "endpoint": "https://aiagent.tessa.tech/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "tessa-services",
         "tessa-case-studies",
@@ -1011,7 +915,7 @@
       "endpoint": "https://mcp-server.runglab.dev/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "audit-domain-readiness",
         "profile-mcp-tools",
@@ -1042,7 +946,7 @@
       "endpoint": "https://suprsonic.ai/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "web_search",
         "google_maps",
@@ -1072,7 +976,7 @@
       "endpoint": "https://api.specstream.ai/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "search-api",
         "extract-api",
@@ -1102,7 +1006,7 @@
       "endpoint": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "trace_crypto_funds",
         "check_wallet_address_risk",
@@ -1132,7 +1036,7 @@
       "endpoint": "https://jzallxzbbdtelcpabfgr.supabase.co/functions/v1/agent-economy-a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "pre-signing-quote-firebreak",
         "free-x402-receipt-demo-campaign",
@@ -1162,7 +1066,7 @@
       "endpoint": "https://lumen-zero-a2a.lumen-b2b.workers.dev/a2a/v1",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "lumen-machine-store",
         "lumen-paid-service-catalog",
@@ -1191,7 +1095,7 @@
       "endpoint": "https://vibeapihub.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "sr-astro",
         "sr-astro-sub",
@@ -1219,7 +1123,7 @@
       "endpoint": "https://agentosaurus.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "read_audit",
         "read_policy_gateway",
@@ -1247,7 +1151,7 @@
       "endpoint": "https://ipvolt.com/beta/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "catalog",
         "access",
@@ -1275,7 +1179,7 @@
       "endpoint": "https://agent-tools.cloud/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask_analyst",
         "research_report",
@@ -1303,7 +1207,7 @@
       "endpoint": "https://www.nanoempireai.com/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "recallguard-guard",
         "recallguard-vin-decode",
@@ -1331,7 +1235,7 @@
       "endpoint": "https://www.hireeli.io/s/eli-internal/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "get_offer",
         "list_plans",
@@ -1358,7 +1262,7 @@
       "endpoint": "https://mcp.tokenbank.world/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "find_buyable_offers",
         "find_answer",
@@ -1385,7 +1289,7 @@
       "endpoint": "https://magic-you-agentic-commerce-lab.j-radom.chatgpt.site/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "list-open-collaboration-tasks",
         "submit-experiment-work",
@@ -1412,7 +1316,7 @@
       "endpoint": "https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "v1_guard_agent_input",
         "v1_x402_challenge_audit",
@@ -1438,7 +1342,7 @@
       "endpoint": "https://audit.obsidianmatrixllc.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "free_website_check",
         "compare_websites",
@@ -1463,7 +1367,7 @@
       "endpoint": "https://www.kognai.ai/v1/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "kreativ.image",
         "kreativ.video",
@@ -1488,7 +1392,7 @@
       "endpoint": "https://enrich.hiremarco.com/a2a/v1",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ping",
         "verify-email",
@@ -1512,7 +1416,7 @@
       "endpoint": "https://zivtrack.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "app_overview",
         "pricing",
@@ -1536,7 +1440,7 @@
       "endpoint": "https://api.shipbastion.com/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "vibeshield_web_security_audit",
         "email_dns_spf_dmarc_audit",
@@ -1560,7 +1464,7 @@
       "endpoint": "https://dialu.hu/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask",
         "lookup_number",
@@ -1583,7 +1487,7 @@
       "endpoint": "https://diala.it/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask",
         "lookup_number",
@@ -1606,7 +1510,7 @@
       "endpoint": "https://alodi.fr/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask",
         "lookup_number",
@@ -1629,7 +1533,7 @@
       "endpoint": "https://dialu.de/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask",
         "lookup_number",
@@ -1652,7 +1556,7 @@
       "endpoint": "https://a2a.strataigize.com/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "company_profile",
         "list_services",
@@ -1675,7 +1579,7 @@
       "endpoint": "https://emergent.is/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask-emergent",
         "about-emergent",
@@ -1698,7 +1602,7 @@
       "endpoint": "https://emergenttechnologies.ai/a2a",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "ask-emergent",
         "consulting-offer",
@@ -1721,7 +1625,7 @@
       "endpoint": "https://evasdesigns.in/a2a/",
       "healthy": true,
       "conformance": true,
-      "uptime_percentage": 100.0,
+      "uptime_percentage": 100,
       "skills": [
         "get_business_profile",
         "plan_interior_design",
@@ -1732,6 +1636,52 @@
         "view_project_portfolio"
       ],
       "registry_id": "fdb97730-9de9-4d87-ae5c-751f3530ef84",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "makeup.land",
+      "author": "א. ט. הפקות בע״מ / A.T. Hafakot Ltd.",
+      "gap": "procurement",
+      "matched_query": "tender",
+      "well_known_uri": "https://makeup.land/.well-known/agent-card.json",
+      "endpoint": "https://makeup.land/api/v1",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "shade_match",
+        "product_search",
+        "customer_lookup",
+        "cart_management",
+        "order_history",
+        "gift_card_redeem",
+        "register_customer"
+      ],
+      "registry_id": "9b6f62de-5ad6-41eb-9f79-7fa4f17d6b69",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "TripDeDee",
+      "author": "TripDeDee",
+      "gap": "procurement",
+      "matched_query": "supplier",
+      "well_known_uri": "https://tripdedee.com/.well-known/agent-card.json",
+      "endpoint": "https://tripdedee.com/api/ai/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "find_shops",
+        "shop_info",
+        "place_order",
+        "stays",
+        "find_people",
+        "hire_person",
+        "jobs_errands"
+      ],
+      "registry_id": "39a5868d-6b7d-49b6-812b-8415ebaa4fc3",
       "status": "discovered",
       "authority": "none"
     }
