@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-22T00:47:48.155938+00:00",
+  "generated_at": "2026-12-22T14:19:23.526794+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -735,6 +735,40 @@
         "page_to_markdown"
       ],
       "registry_id": "9fe59a0c-b511-4ae3-b558-069120697d63",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "PCBEditor",
+      "author": "PCBEditor",
+      "gap": "architecture_construction",
+      "matched_query": "architecture",
+      "well_known_uri": "https://mcp.pcbeditor.com/.well-known/agent-card.json",
+      "endpoint": "https://mcp.pcbeditor.com/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "design_board",
+        "get_job",
+        "answer_question",
+        "edit_board",
+        "route_board",
+        "review_board",
+        "get_board",
+        "run_drc",
+        "export_board",
+        "import_kicad",
+        "list_designs",
+        "search_parts",
+        "get_part",
+        "list_inventory",
+        "add_inventory_part",
+        "open_in_editor",
+        "rate_board",
+        "account_status"
+      ],
+      "registry_id": "be1b4080-d345-436d-858c-eab22021705d",
       "status": "discovered",
       "authority": "none"
     },
@@ -1642,29 +1676,6 @@
         "jobs_errands"
       ],
       "registry_id": "39a5868d-6b7d-49b6-812b-8415ebaa4fc3",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "Alodi.ro",
-      "author": "Alodi.ro",
-      "gap": "interoperability",
-      "matched_query": "mcp",
-      "well_known_uri": "https://alodi.ro/.well-known/agent-card.json",
-      "endpoint": "https://alodi.ro/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "ask",
-        "lookup_number",
-        "get_reviews",
-        "latest_reviews",
-        "most_searched_numbers",
-        "list_places",
-        "list_place_numbers"
-      ],
-      "registry_id": "929d8f15-d852-425a-b8a2-384b80685a28",
       "status": "discovered",
       "authority": "none"
     }
