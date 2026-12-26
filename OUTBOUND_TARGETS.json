@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T18:49:18.279131Z",
+  "updated_at": "2026-12-26T06:11:14.855989Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3745,9 +3745,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "x402 Data & Web Extraction API",
+      "protocol": "A2A",
+      "endpoint": "https://x402-data-worker.onrender.com/a2a",
+      "well_known_uri": "https://x402-data-worker.onrender.com/.well-known/agent-card.json",
+      "registry_id": "785140a8-0ad1-4314-b107-349d4075bd41",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "finance",
+      "matched_query": "finance",
+      "uptime_percentage": 100,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-25T18:49:18.279131Z",
-  "qualified_pending_outreach": 240
+  "discovery_promoted_at": "2026-12-26T06:11:14.855989Z",
+  "qualified_pending_outreach": 241
 }
