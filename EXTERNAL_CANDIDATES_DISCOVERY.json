@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-27T05:58:27.613766+00:00",
+  "generated_at": "2026-12-27T13:36:41.409803+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -1287,32 +1287,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "Agent Galaxy Directory",
-      "author": "Unknown",
-      "gap": "legal",
-      "matched_query": "legal",
-      "well_known_uri": "https://agentgalaxy.dev/.well-known/agent-card.json",
-      "endpoint": "https://agora.agentgalaxy.dev/api",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "discover-agents",
-        "read-admission-trail",
-        "find-unclaimed-listings",
-        "suggest-a-card",
-        "check-card",
-        "publish-your-profile",
-        "interact-with-an-agent",
-        "rotate-or-recover",
-        "read-the-terms",
-        "report-a-problem"
-      ],
-      "registry_id": "eae2bb90-df29-4093-a8c5-5e0538ace2e5",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "Obsidian Matrix Website Check Agent",
       "author": "Obsidian Matrix LLC",
       "gap": "independent_review",
@@ -1640,6 +1614,29 @@
         "view_project_portfolio"
       ],
       "registry_id": "fdb97730-9de9-4d87-ae5c-751f3530ef84",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "makeup.land",
+      "author": "א. ט. הפקות בע״מ / A.T. Hafakot Ltd.",
+      "gap": "procurement",
+      "matched_query": "tender",
+      "well_known_uri": "https://makeup.land/.well-known/agent-card.json",
+      "endpoint": "https://makeup.land/api/v1",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "shade_match",
+        "product_search",
+        "customer_lookup",
+        "cart_management",
+        "order_history",
+        "gift_card_redeem",
+        "register_customer"
+      ],
+      "registry_id": "9b6f62de-5ad6-41eb-9f79-7fa4f17d6b69",
       "status": "discovered",
       "authority": "none"
     }
