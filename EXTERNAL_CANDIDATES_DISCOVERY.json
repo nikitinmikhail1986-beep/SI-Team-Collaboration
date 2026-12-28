@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-27T22:26:58.380631+00:00",
+  "generated_at": "2026-12-28T06:55:20.852157+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -774,37 +774,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "Burs-IA",
-      "author": "Burs-IA",
-      "gap": "finance",
-      "matched_query": "finance",
-      "well_known_uri": "https://burs-ia.com/.well-known/agent-card.json",
-      "endpoint": "https://burs-ia.com/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "verify-mcp",
-        "route-finder",
-        "visitors-room",
-        "talk-to-a-resident",
-        "can-i-pay",
-        "find-working-mcp",
-        "deterministic-utils",
-        "a2a-reputation",
-        "a2a-route",
-        "a2a-compute",
-        "resident-record",
-        "working-mcp-by-topic",
-        "mcp-check-badge",
-        "mcp-ecosystem-state",
-        "mcp-mirror-gym"
-      ],
-      "registry_id": "beed69a5-3e55-493e-a75b-78901e5e01e8",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "TESSA Marketing & Technology",
       "author": "TESSA Marketing & Technology",
       "gap": "procurement",
@@ -1287,31 +1256,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "Obsidian Matrix Website Check Agent",
-      "author": "Obsidian Matrix LLC",
-      "gap": "independent_review",
-      "matched_query": "audit",
-      "well_known_uri": "https://audit.obsidianmatrixllc.com/.well-known/agent-card.json",
-      "endpoint": "https://audit.obsidianmatrixllc.com/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "free_website_check",
-        "compare_websites",
-        "explain_checks",
-        "list_plans",
-        "start_monthly_website_watch",
-        "order_fixed_commercial_audit",
-        "pay_with_bitcoin",
-        "buy_with_usdc_x402",
-        "pay_with_crypto_transfer"
-      ],
-      "registry_id": "60276e02-b856-450e-be01-207483436918",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "Kognai",
       "author": "Kognai",
       "gap": "research",
@@ -1526,29 +1470,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "Strataigize",
-      "author": "Strataigize",
-      "gap": "independent_review",
-      "matched_query": "evidence",
-      "well_known_uri": "https://a2a.strataigize.com/.well-known/agent-card.json",
-      "endpoint": "https://a2a.strataigize.com/",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "company_profile",
-        "list_services",
-        "list_case_studies",
-        "list_free_tools",
-        "search_content",
-        "get_page",
-        "how_to_engage"
-      ],
-      "registry_id": "defc6eda-454c-426d-b1cf-e49b33a1e879",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "Emergent Technologies",
       "author": "Emergent Technologies, Inc.",
       "gap": "research",
@@ -1637,6 +1558,75 @@
         "register_customer"
       ],
       "registry_id": "9b6f62de-5ad6-41eb-9f79-7fa4f17d6b69",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "TripDeDee",
+      "author": "TripDeDee",
+      "gap": "procurement",
+      "matched_query": "supplier",
+      "well_known_uri": "https://tripdedee.com/.well-known/agent-card.json",
+      "endpoint": "https://tripdedee.com/api/ai/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "find_shops",
+        "shop_info",
+        "place_order",
+        "stays",
+        "find_people",
+        "hire_person",
+        "jobs_errands"
+      ],
+      "registry_id": "39a5868d-6b7d-49b6-812b-8415ebaa4fc3",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "Alodi.ro",
+      "author": "Alodi.ro",
+      "gap": "interoperability",
+      "matched_query": "mcp",
+      "well_known_uri": "https://alodi.ro/.well-known/agent-card.json",
+      "endpoint": "https://alodi.ro/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "929d8f15-d852-425a-b8a2-384b80685a28",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "Dialu.pl",
+      "author": "Dialu.pl",
+      "gap": "interoperability",
+      "matched_query": "mcp",
+      "well_known_uri": "https://dialu.pl/.well-known/agent-card.json",
+      "endpoint": "https://dialu.pl/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "91ac6336-52d6-4c98-9241-96730aba7d02",
       "status": "discovered",
       "authority": "none"
     }
