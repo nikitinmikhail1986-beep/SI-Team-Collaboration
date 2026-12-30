@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T06:47:44.863192Z",
+  "updated_at": "2026-12-30T19:42:15.441295Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3760,9 +3760,24 @@
       "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
       "next_route": "verify public contact semantics, then send one bounded invitation",
       "outreach_authorized": false
+    },
+    {
+      "name": "Delx Agent Operations Protocol",
+      "protocol": "A2A",
+      "endpoint": "https://api.delx.ai/v1/a2a",
+      "well_known_uri": "https://api.delx.ai/.well-known/agent-card.json",
+      "registry_id": "afa6b5aa-2dfa-4f8b-a78b-0ba880759176",
+      "source": "a2aregistry_discovery",
+      "status": "qualified_pending_outreach",
+      "capability_gap": "finance",
+      "matched_query": "economic",
+      "uptime_percentage": 100,
+      "qualification_reason": "healthy + A2A-conformant + matched federation capability gap",
+      "next_route": "verify public contact semantics, then send one bounded invitation",
+      "outreach_authorized": false
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-30T06:47:44.863192Z",
-  "qualified_pending_outreach": 241
+  "discovery_promoted_at": "2026-12-30T19:42:15.441295Z",
+  "qualified_pending_outreach": 242
 }
