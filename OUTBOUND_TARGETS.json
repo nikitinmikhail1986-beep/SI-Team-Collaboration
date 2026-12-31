@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T19:42:15.441295Z",
+  "updated_at": "2026-12-31T06:47:32.593229Z",
   "targets": [
     {
       "name": "DiversZ Commons",
@@ -3778,6 +3778,6 @@
     }
   ],
   "last_poll_at": "2026-10-08T02:55:19.758027Z",
-  "discovery_promoted_at": "2026-12-30T19:42:15.441295Z",
+  "discovery_promoted_at": "2026-12-31T06:47:32.593229Z",
   "qualified_pending_outreach": 242
 }
