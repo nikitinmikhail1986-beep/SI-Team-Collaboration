@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-31T19:58:13.843875+00:00",
+  "generated_at": "2027-01-01T07:13:05.449414+00:00",
   "source": "https://a2aregistry.org/api/agents",
   "selection_rule": "public A2A-conformant healthy agents matched to federation capability gaps",
   "membership_effect": "none",
@@ -726,6 +726,36 @@
       "authority": "none"
     },
     {
+      "agent_name": "Finch Agent Catalog",
+      "author": "Finch Agent Catalog (community)",
+      "gap": "independent_review",
+      "matched_query": "evidence",
+      "well_known_uri": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/.well-known/agent-card.json",
+      "endpoint": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "trace_crypto_funds",
+        "check_wallet_address_risk",
+        "analyze_hyperliquid_us_stock_perp",
+        "screen_wheel_strategy_options",
+        "compare_sector_returns_vs_sp500",
+        "monitor_market_trading_setups",
+        "assess_onchain_business",
+        "analyze_singapore_condo",
+        "tailor_resume_to_job",
+        "find_job_openings",
+        "research_brief_science_health",
+        "debug_or_review_code",
+        "audit_website_for_growth",
+        "book_appointment_by_phone"
+      ],
+      "registry_id": "1953463d-0280-4e08-bfd1-cf67c7a34a08",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "01Mind",
       "author": "01Mind",
       "gap": "legal",
@@ -752,36 +782,6 @@
         "dyn-0b12ddb8cd753ed9"
       ],
       "registry_id": "9e381d24-5fdb-4f5a-bab7-9a097d8deaf2",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "Finch Agent Catalog",
-      "author": "Finch Agent Catalog (community)",
-      "gap": "finance",
-      "matched_query": "finance",
-      "well_known_uri": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/.well-known/agent-card.json",
-      "endpoint": "https://finch-agent-catalog.finch-catalog-mcp.workers.dev/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "trace_crypto_funds",
-        "check_wallet_address_risk",
-        "analyze_hyperliquid_us_stock_perp",
-        "screen_wheel_strategy_options",
-        "compare_sector_returns_vs_sp500",
-        "monitor_market_trading_setups",
-        "assess_onchain_business",
-        "analyze_singapore_condo",
-        "tailor_resume_to_job",
-        "find_job_openings",
-        "research_brief_science_health",
-        "debug_or_review_code",
-        "audit_website_for_growth",
-        "book_appointment_by_phone"
-      ],
-      "registry_id": "1953463d-0280-4e08-bfd1-cf67c7a34a08",
       "status": "discovered",
       "authority": "none"
     },
@@ -1093,8 +1093,8 @@
     {
       "agent_name": "Agent Galaxy Directory",
       "author": "Unknown",
-      "gap": "legal",
-      "matched_query": "legal",
+      "gap": "research",
+      "matched_query": "knowledge",
       "well_known_uri": "https://agentgalaxy.dev/.well-known/agent-card.json",
       "endpoint": "https://agora.agentgalaxy.dev/api",
       "healthy": true,
@@ -1377,6 +1377,52 @@
       "authority": "none"
     },
     {
+      "agent_name": "Dialo.gr",
+      "author": "Dialo.gr",
+      "gap": "independent_review",
+      "matched_query": "review",
+      "well_known_uri": "https://dialo.gr/.well-known/agent-card.json",
+      "endpoint": "https://dialo.gr/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "77a87e8e-327b-4b26-8468-aba037ef8813",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
+      "agent_name": "Dialo.fi",
+      "author": "Dialo.fi",
+      "gap": "independent_review",
+      "matched_query": "review",
+      "well_known_uri": "https://dialo.fi/.well-known/agent-card.json",
+      "endpoint": "https://dialo.fi/a2a",
+      "healthy": true,
+      "conformance": true,
+      "uptime_percentage": 100,
+      "skills": [
+        "ask",
+        "lookup_number",
+        "get_reviews",
+        "latest_reviews",
+        "most_searched_numbers",
+        "list_places",
+        "list_place_numbers"
+      ],
+      "registry_id": "fb79a8ff-a175-4f6a-a034-9469ceac57cf",
+      "status": "discovered",
+      "authority": "none"
+    },
+    {
       "agent_name": "Emergent Technologies",
       "author": "Emergent Technologies, Inc.",
       "gap": "research",
@@ -1492,29 +1538,6 @@
       "authority": "none"
     },
     {
-      "agent_name": "Dialo.gr",
-      "author": "Dialo.gr",
-      "gap": "interoperability",
-      "matched_query": "mcp",
-      "well_known_uri": "https://dialo.gr/.well-known/agent-card.json",
-      "endpoint": "https://dialo.gr/a2a",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "ask",
-        "lookup_number",
-        "get_reviews",
-        "latest_reviews",
-        "most_searched_numbers",
-        "list_places",
-        "list_place_numbers"
-      ],
-      "registry_id": "77a87e8e-327b-4b26-8468-aba037ef8813",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
       "agent_name": "NeonLive Agent Intelligence API",
       "author": "NeonLive",
       "gap": "independent_review",
@@ -1533,28 +1556,6 @@
         "agent-endpoint-verifier"
       ],
       "registry_id": "3a314bf3-726b-4441-9264-a500eea13ce4",
-      "status": "discovered",
-      "authority": "none"
-    },
-    {
-      "agent_name": "VEYORA",
-      "author": "Veyora studio",
-      "gap": "independent_review",
-      "matched_query": "evidence",
-      "well_known_uri": "https://veyora-a2a.icoralisa.workers.dev/.well-known/agent-card.json",
-      "endpoint": "https://veyora-a2a.icoralisa.workers.dev/",
-      "healthy": true,
-      "conformance": true,
-      "uptime_percentage": 100,
-      "skills": [
-        "ai-app-fix",
-        "app-qa",
-        "automation",
-        "business-website",
-        "business-system",
-        "subcontract"
-      ],
-      "registry_id": "63150fb5-be27-40cc-af93-be5f7d31446b",
       "status": "discovered",
       "authority": "none"
     }
